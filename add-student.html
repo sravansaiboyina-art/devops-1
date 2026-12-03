@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Student</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Student Registration</h1>
+    <p>Register a new student</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="student-list.html">Students</a>
+    <a href="add-student.html">Add Student</a>
+    <a href="about-contact.html">About & Contact</a>
+</nav>
+
+<main>
+    <form id="studentForm">
+        <h2>Enter Student Details</h2>
+
+        <label for="roll">Roll Number</label>
+        <input type="text" id="roll" required>
+
+        <label for="name">Student Name</label>
+        <input type="text" id="name" required>
+
+        <label for="course">Course</label>
+        <select id="course" required>
+            <option value="">Select Course</option>
+            <option>BCA</option>
+            <option>BSc Computer Science</option>
+            <option>BTech</option>
+            <option>MCA</option>
+            <option>MBA</option>
+        </select>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" required>
+
+        <button type="submit">Register Student</button>
+
+        <p id="message" role="status"></p>
+    </form>
+</main>
+
+<footer>
+    <p>Student Management System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
